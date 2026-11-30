@@ -1,7 +1,7 @@
 :root {
   color-scheme: dark;
   --bg: oklch(12.9% 0.042 264.695);
-  --header-height: 80px;
+  --header-height: clamp(64px, 11dvh, 80px);
   --surface: oklch(20.8% 0.042 265.755);
   --raised: oklch(27.9% 0.041 260.031);
   --border: oklch(44.6% 0.043 257.281);
@@ -55,9 +55,6 @@ a, button, input, textarea { -webkit-tap-highlight-color: transparent; }
 [class$='__eyebrow'] { font-family: var(--font-mono); }
 .sobre h2, .projetos h2, .contato h2, .certificados__heading h2 { font-weight: 650; }
 
-@media (max-width: 850px) {
-  :root { --header-height: 112px; }
-}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
